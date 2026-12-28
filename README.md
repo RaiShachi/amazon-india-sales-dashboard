@@ -60,3 +60,7 @@ The dashboard uses the following KPIs to measure business performance:
 | Cancellation Rate (%) | (Cancelled Orders / Total Orders) × 100. |
 
 These KPIs help evaluate revenue, profitability, customer order activity, and order-related losses.
+
+## Dashboard Preview
+
+![Amazon India Sales Dashboard](Amazon_Sales_Dashboard.png)
