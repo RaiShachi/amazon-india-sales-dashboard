@@ -64,3 +64,20 @@ These KPIs help evaluate revenue, profitability, customer order activity, and or
 ## Dashboard Preview
 
 ![Amazon India Sales Dashboard](Amazon_Sales_Dashboard.png)
+
+## Key Findings & Business Insights
+
+Based on the analysis of 10,000 Amazon India sales records:
+
+1. **Strong Revenue Performance:** The business generated total sales of ₹15.58 crore with a total profit of approximately ₹3.32 crore.
+2. **Profitability:** The overall profit margin is 21.29%, indicating that the business generated approximately ₹21.29 in profit for every ₹100 in sales.
+3. **Order Volume:** A total of 10,000 orders were recorded, with 24,926 units sold.
+4. **Average Order Value:** The average order value (AOV) is ₹15,578.99, representing the average sales value per order.
+5. **Order Issues:** The return rate is 4.85%, while the cancellation rate is 5.00%. Together, these indicate opportunities to improve order fulfilment and reduce revenue loss.
+
+## Business Recommendations
+
+1. **Reduce Returns and Cancellations:** Investigate categories and products with higher return and cancellation rates to identify recurring issues and improve product descriptions and fulfilment processes.
+2. **Improve Product Performance:** Focus on high-performing products and categories while reviewing underperforming products to improve sales and profitability.
+3. **Optimize Payment and Fulfilment:** Compare payment and fulfilment methods to identify patterns in sales and profitability, and improve operational efficiency.
+
