@@ -16,3 +16,30 @@ The project uses Microsoft Excel, PivotTables, PivotCharts, slicers, and calcula
 - Compare payment and fulfilment methods.
 - Analyze sales and profit across different states.
 - Provide an interactive dashboard to support business decisions.
+
+## Dataset Description
+
+The project uses an Amazon India sales dataset containing 10,000 sales records.
+
+The dataset includes the following information:
+
+- **Order Details:** Order ID and Order Date.
+- **Product Details:** Product Category and Product Name.
+- **Sales Details:** Quantity, Unit Price, Discount Percentage, Total Sales, and Profit.
+- **Transaction Details:** Payment Method and Fulfilment Method.
+- **Order Information:** Order Status.
+- **Geographical Information:** Shipping State.
+
+**Data Period:** January 2024 – August 2026.
+
+## Data Cleaning and Preprocessing
+
+The following preprocessing steps were performed using Microsoft Excel:
+
+1. Converted the Order Date column from text format into a proper date format.
+2. Converted the dataset into an Excel Table for easier data management.
+3. Checked for duplicate records and duplicate Order IDs.
+4. Checked for missing or blank values.
+5. Validated numerical columns, including quantity, sales, profit, and discount percentage.
+6. Verified that discount values were within the expected range.
+7. Preserved the original dataset separately and performed analysis using a working copy.
