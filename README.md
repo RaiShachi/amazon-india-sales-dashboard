@@ -43,3 +43,20 @@ The following preprocessing steps were performed using Microsoft Excel:
 5. Validated numerical columns, including quantity, sales, profit, and discount percentage.
 6. Verified that discount values were within the expected range.
 7. Preserved the original dataset separately and performed analysis using a working copy.
+
+## Key Performance Indicators (KPIs)
+
+The dashboard uses the following KPIs to measure business performance:
+
+| KPI | Definition |
+|---|---|
+| Total Sales | Sum of revenue generated from all orders. |
+| Total Profit | Sum of profit earned from all orders. |
+| Total Orders | Total number of unique orders. |
+| Units Sold | Total quantity of products sold. |
+| Average Order Value (AOV) | Total Sales divided by Total Orders. |
+| Profit Margin (%) | (Total Profit / Total Sales) × 100. |
+| Return Rate (%) | (Returned Orders / Total Orders) × 100. |
+| Cancellation Rate (%) | (Cancelled Orders / Total Orders) × 100. |
+
+These KPIs help evaluate revenue, profitability, customer order activity, and order-related losses.
