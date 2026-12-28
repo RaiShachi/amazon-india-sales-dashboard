@@ -81,3 +81,36 @@ Based on the analysis of 10,000 Amazon India sales records:
 2. **Improve Product Performance:** Focus on high-performing products and categories while reviewing underperforming products to improve sales and profitability.
 3. **Optimize Payment and Fulfilment:** Compare payment and fulfilment methods to identify patterns in sales and profitability, and improve operational efficiency.
 
+## Dashboard Usage Instructions
+
+The dashboard is designed to be interactive and easy to use.
+
+1. Open the `Amazon_Sales_Dashboard.xlsx` file in Microsoft Excel.
+2. Navigate to the Dashboard worksheet.
+3. View the KPI cards to understand overall sales and business performance.
+4. Use the available slicers to filter data by:
+   - Product Category
+   - Order Status
+   - Payment Method
+   - Fulfilment Method
+   - Shipping State
+5. Observe how the KPI cards and charts update based on the selected filters.
+6. Use the charts to compare sales, profit, product performance, order statuses, and geographical performance.
+7. Clear the slicer filters to return to the overall dataset view.
+
+## Tools and Technologies Used
+
+- **Microsoft Excel:** Data cleaning, preprocessing, calculations, and dashboard development.
+- **Excel Tables:** Structured data management.
+- **PivotTables:** Data summarization and analysis.
+- **PivotCharts:** Visual representation of business performance.
+- **Excel Slicers:** Interactive filtering of dashboard data.
+- **GitHub:** Project documentation and version control.
+
+## Project Limitations
+
+- The analysis is based on the provided dataset and may not represent the complete real-world sales performance of Amazon India.
+- The dashboard reflects historical data and does not provide real-time sales updates.
+- The analysis depends on the accuracy and completeness of the source dataset.
+- The dashboard is designed for Microsoft Excel; some interactive features may not work as expected in other spreadsheet applications.
+- The project focuses on descriptive analysis and does not include predictive sales forecasting.
